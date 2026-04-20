@@ -68,6 +68,8 @@ The project currently contains this generated release build artifact:
 
 This file is a release APK, but it is not signed yet.
 
+For this experimental repository, the unsigned APK is committed to the repo so it can be downloaded directly from GitHub.
+
 ## Direct APK Download Placeholder
 
 Use this section when you have a signed APK hosted for users to download directly.
@@ -76,6 +78,8 @@ Use this section when you have a signed APK hosted for users to download directl
 - Signed APK placeholder path: `release/app-release.apk`
 - APK download URL placeholder: `https://your-domain.example/downloads/app-release.apk`
 - Replace the placeholder values above after signing the APK and uploading it to a public location.
+
+For now, experimental users can download the unsigned file directly from the repository release folder.
 
 ## Install APK Over USB
 
