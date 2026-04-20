@@ -68,9 +68,29 @@ The project currently contains this generated release build artifact:
 
 This file is a release APK, but it is not signed yet.
 
+Important:
+The unsigned APK is stored in the repository for testing and inspection, but it is not the final signed package for production distribution.
+
 For this experimental repository, the unsigned APK is committed to the repo so it can be downloaded directly from GitHub.
 
-## Direct APK Download Placeholder
+## GitHub Download
+
+Current repository:
+
+- `https://github.com/stoner-lab/todolist-android-app`
+
+Current APK file in the repository:
+
+- `release/app-release-unsigned.apk`
+
+Direct file URL:
+
+- `https://raw.githubusercontent.com/stoner-lab/todolist-android-app/main/release/app-release-unsigned.apk`
+
+Note:
+This file is unsigned. Keep it for testing or archival purposes. If you want a user-ready APK, generate and publish a signed release build.
+
+## Signed APK Placeholder
 
 Use this section when you have a signed APK hosted for users to download directly.
 
