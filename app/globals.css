@@ -22,5 +22,63 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.react-datepicker-wrapper,
+.react-datepicker__input-container {
+  display: block;
+  width: 100%;
+}
+
+.mobile-calendar.react-calendar {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  font-family: inherit;
+}
+
+.mobile-calendar .react-calendar__navigation {
+  margin-bottom: 1rem;
+}
+
+.mobile-calendar .react-calendar__navigation button {
+  min-width: 44px;
+  border-radius: 999px;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.mobile-calendar .react-calendar__month-view__weekdays {
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: #64748b;
+}
+
+.mobile-calendar .react-calendar__tile {
+  min-height: 74px;
+  border-radius: 18px;
+  background: #f8fafc;
+}
+
+.mobile-calendar .react-calendar__tile--active,
+.mobile-calendar .react-calendar__tile:enabled:hover,
+.mobile-calendar .react-calendar__tile:enabled:focus {
+  background: #e0f2fe;
+  color: #0f172a;
+}
+
+@media (max-width: 640px) {
+  .mobile-calendar .react-calendar__tile {
+    min-height: 64px;
+    padding: 0.35rem 0.15rem;
+  }
 }

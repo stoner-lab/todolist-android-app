@@ -19,6 +19,7 @@
 
 # production
 /build
+/release/*.apk
 
 # misc
 .DS_Store
