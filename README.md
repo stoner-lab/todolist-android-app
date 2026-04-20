@@ -54,11 +54,37 @@ npx cap open android
 
 This builds the app into `out/`, copies it into `android/app/src/main/assets/public`, and opens the Android project.
 
+## APK Types
+
+This project can produce three different APK variants:
+
+### Debug APK
+
+- Path: `android/app/build/outputs/apk/debug/app-debug.apk`
+- Purpose: local development and quick USB testing
+- Install command:
+
+```bash
+adb install -r android/app/build/outputs/apk/debug/app-debug.apk
+```
+
+### Unsigned Release APK
+
+- Path: `release/app-release-unsigned.apk`
+- Purpose: testing and archival only
+- Note: this file is not the final distributable APK
+
+### Signed Release APK
+
+- Path: `release/app-release.apk`
+- Purpose: the main APK to share and install directly on devices
+- Status: signed and ready for direct installation testing
+
 ## Build APK In Android Studio
 
 1. Wait for Gradle sync to finish.
 2. Open Build > Build Bundle(s) / APK(s) > Build APK(s).
-3. Use the APK at `android/app/build/outputs/apk/debug/app-debug.apk`.
+3. Use the APK type you need from the paths above.
 
 ## Current Release Artifact
 
@@ -93,6 +119,31 @@ Direct file URL:
 Note:
 This file is signed and intended for direct installation testing.
 
+## Install Signed APK On A Phone
+
+### Method 1: Download And Install Directly On The Phone
+
+1. Open this file URL on the phone:
+
+- `https://raw.githubusercontent.com/stoner-lab/todolist-android-app/main/release/app-release.apk`
+
+2. Download the APK.
+3. If Android blocks the install, allow installs from the browser or file manager you used.
+4. Open the downloaded APK and install it.
+
+### Method 2: Install Over USB With ADB
+
+1. Enable Developer Options on the phone.
+2. Enable USB debugging.
+3. Connect the device with USB.
+4. Accept the debugging prompt on the phone.
+5. Run:
+
+```bash
+adb devices
+adb install -r release/app-release.apk
+```
+
 ## Signed APK
 
 Use this section for the current signed APK that can be shared directly.
@@ -103,7 +154,7 @@ Use this section for the current signed APK that can be shared directly.
 
 For now, users can download the signed file directly from the repository release folder.
 
-## Install APK Over USB
+## Install Debug APK Over USB
 
 1. Enable Developer Options on the phone.
 2. Enable USB debugging.

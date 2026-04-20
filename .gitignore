@@ -39,6 +39,9 @@ android/app/*.keystore
 # vercel
 .vercel
 
+# local editor files
+.vscode/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
