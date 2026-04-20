@@ -62,16 +62,19 @@ This builds the app into `out/`, copies it into `android/app/src/main/assets/pub
 
 ## Current Release Artifact
 
-The project currently contains this generated release build artifact:
+The project currently contains these generated release build artifacts:
 
+- `release/app-release.apk`
 - `release/app-release-unsigned.apk`
 
-This file is a release APK, but it is not signed yet.
+`release/app-release.apk` is the signed release APK.
+
+`release/app-release-unsigned.apk` is the unsigned build kept for testing and inspection.
 
 Important:
-The unsigned APK is stored in the repository for testing and inspection, but it is not the final signed package for production distribution.
+The signed APK is the correct file to share for direct installation.
 
-For this experimental repository, the unsigned APK is committed to the repo so it can be downloaded directly from GitHub.
+For this experimental repository, both APK files are committed to the repo so they can be downloaded directly from GitHub.
 
 ## GitHub Download
 
@@ -81,25 +84,24 @@ Current repository:
 
 Current APK file in the repository:
 
-- `release/app-release-unsigned.apk`
+- `release/app-release.apk`
 
 Direct file URL:
 
-- `https://raw.githubusercontent.com/stoner-lab/todolist-android-app/main/release/app-release-unsigned.apk`
+- `https://raw.githubusercontent.com/stoner-lab/todolist-android-app/main/release/app-release.apk`
 
 Note:
-This file is unsigned. Keep it for testing or archival purposes. If you want a user-ready APK, generate and publish a signed release build.
+This file is signed and intended for direct installation testing.
 
-## Signed APK Placeholder
+## Signed APK
 
-Use this section when you have a signed APK hosted for users to download directly.
+Use this section for the current signed APK that can be shared directly.
 
-- Current local release artifact: `release/app-release-unsigned.apk`
-- Signed APK placeholder path: `release/app-release.apk`
-- APK download URL placeholder: `https://your-domain.example/downloads/app-release.apk`
-- Replace the placeholder values above after signing the APK and uploading it to a public location.
+- Current local signed artifact: `release/app-release.apk`
+- Current local unsigned artifact: `release/app-release-unsigned.apk`
+- Signed APK download URL: `https://raw.githubusercontent.com/stoner-lab/todolist-android-app/main/release/app-release.apk`
 
-For now, experimental users can download the unsigned file directly from the repository release folder.
+For now, users can download the signed file directly from the repository release folder.
 
 ## Install APK Over USB
 
